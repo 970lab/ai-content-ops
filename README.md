@@ -10,6 +10,8 @@ Read [the workflow in ten simple steps](docs/workflow-at-a-glance.md) for the fu
 
 ## Start here
 
+已有视频，想按账号规则准备平台草稿？打开[免费运营 Skill 中文试用入口](skills/local-media-ops/SKILL.md)。它会引导你保存固定话题、封面和账号偏好，发布后也可以按作品记录回执和数据。
+
 1. Follow [Start with one post](docs/quickstart.md). The default is a complete text draft; no media or code needed.
 2. Use the [six-section starter](templates/first-post.md) and [one copy-paste prompt](templates/start-here-prompt.txt).
 3. If you want a practice run first, use the [included source note](examples/first-post/source-note.md), then compare the [completed draft](examples/first-post/draft.md).
